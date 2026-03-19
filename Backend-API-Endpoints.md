@@ -74,6 +74,7 @@ GET `/api/vehicles/{vehicleId}`
 
 Retrieves a specific vehicle by its ID.
 No request body
+
 ---
 
 **Get All Vehicles**
@@ -81,6 +82,7 @@ GET `/api/vehicles`
 
 Retrieves all vehicles in the system.
 No request body
+
 ---
 
 **Get Vehicles by Status**
@@ -88,6 +90,7 @@ GET `/api/vehicles/status/{status}`
 
 Retrieves all vehicles with a specific status (AVAILABLE, IN_USE, MAINTENANCE, OUT_OF_SERVICE).
 No request body
+
 ---
 
 **Get Vehicles by Provider**
@@ -95,6 +98,7 @@ GET `/api/vehicles/provider/{providerId}`
 
 Retrieves all vehicles owned by a specific provider.
 No request body
+
 ---
 
 **Update Vehicle Status**
@@ -102,6 +106,7 @@ PATCH `/api/vehicles/{vehicleId}/status?status={status}`
 
 Updates the status of a specific vehicle.
 No request body
+
 ---
 
 **Update Vehicle Location**
