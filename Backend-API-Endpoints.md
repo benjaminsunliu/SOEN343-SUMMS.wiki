@@ -132,7 +132,7 @@ No request body
 ---
 
 # Vehicle Reservation API
-
+<br><br>
 **1. Create a Vehicle Reservation**
 
 ---
@@ -168,7 +168,7 @@ Response Body Example
   "status": "CONFIRMED"
 }
 ```
-
+<br><br>
 
 
 **2. Cancel a Vehicle Reservation**
@@ -193,7 +193,7 @@ Response Body Example:
   "status": "CANCELLED"
 }
 ```
-
+<br><br>
 
 
 **3. Get Current User Vehicle Reservations**  
@@ -229,7 +229,7 @@ Response Body Example
   }
 ]
 ```
-
+<br><br>
 
 
 **4. Get Vehicle Reservation by ID**
