@@ -221,12 +221,12 @@ No request body
 ]
 ```
 
-## 4. Get Vehicle Reservation by ID
+**4. Get Vehicle Reservation by ID**
 **Method:** `GET`  
 **Endpoint:** ` /api/vehicle-reservations/{reservationId}`
 ### Path Parameters
 - `reservationId` – ID of the reservation
-### Response Body Example
+**Response Body Example**
 ```json
 {
   "reservationId": 1,
