@@ -146,7 +146,7 @@ Path Parameters
 - `vehicleId` – ID of the vehicle to reserve  
 
 Request Body Example
-```json
+```
 {
   "city": "Montreal",
   "startLocation": { "latitude": 45.5017, "longitude": -73.5673 },
@@ -157,7 +157,7 @@ Request Body Example
 ```
 
 Response Body Example
-```json
+```
 {
   "reservationId": 1,
   "userId": 101,
