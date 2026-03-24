@@ -169,6 +169,8 @@ Response Body Example
 }
 ```
 
+
+
 **2. Cancel a Vehicle Reservation**
 
 ---
@@ -191,6 +193,8 @@ Response Body Example:
   "status": "CANCELLED"
 }
 ```
+
+
 
 **3. Get Current User Vehicle Reservations**  
 
@@ -225,6 +229,8 @@ Response Body Example
   }
 ]
 ```
+
+
 
 **4. Get Vehicle Reservation by ID**
 
