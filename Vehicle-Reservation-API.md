@@ -13,7 +13,7 @@
   "endLocation": { "latitude": 45.5088, "longitude": -73.554 },
   "startDate": "2026-03-24T10:00:00",
   "endDate": "2026-03-24T12:00:00"
-}
+}```
 
 ### Response Body Example
 ```json
@@ -27,4 +27,4 @@
   "startDate": "2026-03-24T10:00:00",
   "endDate": "2026-03-24T12:00:00",
   "status": "CONFIRMED"
-}
+}```
