@@ -136,6 +136,9 @@ No request body
 # Vehicle Reservation API
 
 **1. Create a Vehicle Reservation**
+
+---
+
 Method: `POST`  
 Endpoint: `/api/vehicles/{vehicleId}/reserve`
 
@@ -169,13 +172,15 @@ Response Body Example
 ```
 
 **2. Cancel a Vehicle Reservation**
+
+---
 Method: `POST`  
 Endpoint: `/api/vehicle-reservations/{reservationId}/cancel`
 
-Path Parameters
+Path Parameters:
 - `reservationId` – ID of the reservation to cancel
-Response Body Example
-```json
+Response Body Example:
+```
 {
   "reservationId": 1,
   "userId": 101,
@@ -190,11 +195,13 @@ Response Body Example
 ```
 
 **3. Get Current User Vehicle Reservations**  
+
+---
 Method: `GET`  
 Endpoint: ` /api/users/me/vehicle-reservations`
 
 Response Body Example
-```json
+```
 [
   {
     "reservationId": 1,
@@ -222,12 +229,14 @@ Response Body Example
 ```
 
 **4. Get Vehicle Reservation by ID**
+
+---
 Method: `GET`  
 Endpoint:` /api/vehicle-reservations/{reservationId}`
 Path Parameters
 - `reservationId` – ID of the reservation
 Response Body Example
-```json
+```
 {
   "reservationId": 1,
   "userId": 101,
