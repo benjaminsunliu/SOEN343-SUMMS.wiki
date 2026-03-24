@@ -189,7 +189,7 @@ Response Body Example
 }
 ```
 
-**3. Get Current User Vehicle Reservations**
+**3. Get Current User Vehicle Reservations**  
 Method: `GET`  
 Endpoint: ` /api/users/me/vehicle-reservations`
 
