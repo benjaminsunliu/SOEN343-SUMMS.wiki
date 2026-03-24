@@ -130,8 +130,6 @@ Deletes a specific vehicle from the system.
 No request body
 
 ---
-# Rental Lifecycle
-
 
 # Vehicle Reservation API
 
@@ -249,3 +247,5 @@ Response Body Example
   "status": "CONFIRMED"
 }
 ```
+---
+# Rental Lifecycle
