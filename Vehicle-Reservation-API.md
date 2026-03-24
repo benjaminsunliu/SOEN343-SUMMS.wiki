@@ -15,6 +15,8 @@
   "endDate": "2026-03-24T12:00:00"
 }
 
+### Response Body Example
+```json
 {
   "reservationId": 1,
   "userId": 101,
