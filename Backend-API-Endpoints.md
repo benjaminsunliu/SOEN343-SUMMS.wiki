@@ -146,11 +146,17 @@ Path Parameters
 Request Body Example
 ```
 {
+  "startLocation": {
+    "latitude": 45.5017,
+    "longitude": -73.5673
+  },
+  "endLocation": {
+    "latitude": 45.5080,
+    "longitude": -73.5540
+  },
   "city": "Montreal",
-  "startLocation": { "latitude": 45.5017, "longitude": -73.5673 },
-  "endLocation": { "latitude": 45.5088, "longitude": -73.554 },
-  "startDate": "2026-03-24T10:00:00",
-  "endDate": "2026-03-24T12:00:00"
+  "startDate": "2026-03-25T10:00:00",
+  "endDate": "2026-03-25T12:00:00"
 }
 ```
 
