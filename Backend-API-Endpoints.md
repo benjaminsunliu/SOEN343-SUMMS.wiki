@@ -181,7 +181,7 @@ Response Body Example
 
 ---
 Method: `POST`  
-Endpoint: `/api/vehicle-reservations/{reservationId}/cancel`
+Endpoint: `/reservation/{reservationId}/cancel`
 
 Path Parameters:
 - `reservationId` – ID of the reservation to cancel
